@@ -1,0 +1,13 @@
+{
+  "testName": "simple oracle db mock",
+  "db1": [
+    { "ID": 1, "NAME": "Alice" },
+    { "ID": 2, "NAME": "Bob" },
+    { "ID": 3, "NAME": "Charlie" }
+  ],
+  "db2": [
+    { "ID": 1, "NAME": "Alice" },
+    { "ID": 3, "NAME": "Charlie" },
+    { "ID": 4, "NAME": "Diana" }
+  ]
+}

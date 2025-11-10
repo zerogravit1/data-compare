@@ -1,0 +1,13 @@
+{
+  "db1": {
+    "user": "user1",
+    "password": "pass1",
+    "connectString": "db1.example.com:1521/ORCLPDB1"
+  },
+  "db2": {
+    "user": "user2",
+    "password": "pass2",
+    "connectString": "db2.example.com:1521/ORCLPDB2"
+  },
+  "query": "SELECT * FROM employees WHERE department_id = 10"
+}
